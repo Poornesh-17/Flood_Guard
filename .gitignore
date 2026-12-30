@@ -46,3 +46,10 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Local offline map files
+assets/offline_roads.db
+assets/offline_maps/karnataka_south.mbtiles
+
+# Firebase private credentials
+FloodWatch_AI_backend/*firebase-adminsdk*.json
