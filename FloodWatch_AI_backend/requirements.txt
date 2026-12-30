@@ -8,3 +8,5 @@ tensorflow-cpu
 pillow
 python-multipart
 scikit-learn
+
+firebase-admin
