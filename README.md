@@ -15,3 +15,17 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+## 📱 Download FloodGuard
+
+Download and install the latest Android APK.
+
+### [⬇️ Download FloodGuard APK](https://github.com/Poornesh-17/Flood_Guard/releases/download/v1.0.0/app-release.apk)
+
+**Current Version:** v1.0.0
+
+**Platform:** Android
+
+For installation, download the APK and follow the Android installation instructions.
+
+### GitHub Releases
+[View all FloodGuard releases](https://github.com/Poornesh-17/Flood_Guard/releases)
