@@ -19,9 +19,9 @@ samples, guidance on mobile development, and a full API reference.
 
 Download and install the latest Android APK.
 
-### [⬇️ Download FloodGuard APK](https://github.com/Poornesh-17/Flood_Guard/releases/download/v1.0.0/app-release.apk)
+### [⬇️ Download FloodGuard APK](https://github.com/Poornesh-17/Flood_Guard/releases/download/v1.0.1/app-release.apk)
 
-**Current Version:** v1.0.0
+**Current Version:** v1.0.1
 
 **Platform:** Android
 
